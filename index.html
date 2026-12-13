@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LAUDAY — Korean-inspired skincare for dewy, glowing skin</title>
+  <meta name="claude:search" content="A skincare shop website for a Korean-inspired brand, with a scroll-driven 3D serum bottle, a model presenting the serum on video, a product grid with a shopping bag, and a sideways-scrolling routine gallery. Navy, gold and warm cream with light Archivo type. Like a luxury beauty e-commerce landing page." />
+  <meta name="description" content="LAUDAY makes gentle, ferment-powered skincare for dewy, glass-like skin. Shop Dew Drop Serum, Cloud Cream, Petal Essence and the full glow ritual." />
+  <link rel="canonical" href="https://lauday.shop/" />
+  <meta name="theme-color" content="#071534" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="LAUDAY" />
+  <meta property="og:url" content="https://lauday.shop/" />
+  <meta property="og:title" content="LAUDAY — Skin that wakes up glowing" />
+  <meta property="og:description" content="Gentle, ferment-powered skincare for dewy, glass-like skin." />
+  <meta property="og:image" content="https://lauday.shop/assets/img/web/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="assets/img/web/hero.webp" media="(min-width: 768px)" />
+  <link rel="preload" as="image" href="assets/img/web/hero-sm.webp" media="(max-width: 767px)" />
+  <link rel="stylesheet" href="assets/css/style.css?v=5" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Loader -->
+  <div class="loader" aria-hidden="true">
+    <div class="loader-mark"><span>L</span><span>A</span><span>U</span><span>D</span><span>A</span><span>Y</span></div>
+    <div class="loader-bar"><i></i></div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header" data-header>
+    <div class="wrap header-inner">
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" data-menu-toggle><span></span><span></span></button>
+      <nav class="nav nav-left" aria-label="Primary">
+        <a href="#shop">Shop</a>
+        <a href="#serum">Dew Drop</a>
+        <a href="#ritual">Ritual</a>
+      </nav>
+      <a class="logo" href="#top" aria-label="LAUDAY home">LAUDAY</a>
+      <nav class="nav nav-right" aria-label="Secondary">
+        <a href="#ingredients">Ingredients</a>
+        <a href="#club">Glow Club</a>
+        <button class="bag-btn" data-cart-open aria-label="Open bag">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8Z" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>
+          <span>Bag</span><b class="bag-count" data-cart-count>0</b>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" data-mobile-menu>
+    <nav>
+      <a href="#shop">Shop</a>
+      <a href="#serum">Dew Drop Serum</a>
+      <a href="#ritual">The Ritual</a>
+      <a href="#ingredients">Ingredients</a>
+      <a href="#club">Glow Club</a>
+    </nav>
+    <p class="mobile-menu-foot">Korean-inspired skincare · lauday.shop</p>
+  </div>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero-media" data-hero-media>
+        <picture>
+          <source media="(max-width: 767px)" srcset="assets/img/web/hero-sm.webp" />
+          <img class="hero-img" src="assets/img/web/hero.webp" alt="LAUDAY model holding Dew Drop Serum against a sunlit cream wall" />
+        </picture>
+        <video class="hero-video" data-hero-video muted playsinline preload="none" poster="assets/img/web/hero.webp" aria-hidden="true">
+          <source data-src-desktop="assets/video/hero-1080.mp4" data-src-mobile="assets/video/hero-720.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <canvas class="hero-motes" data-motes aria-hidden="true"></canvas>
+      <div class="hero-veil"></div>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow" data-hero-reveal>Korean-inspired skincare</p>
+          <h1 class="hero-title" data-split>Skin that wakes up glowing.</h1>
+          <p class="hero-sub" data-hero-reveal>Gentle, ferment-powered essentials for dewy, glass-like skin — beginning with a single golden drop.</p>
+          <div class="hero-ctas" data-hero-reveal>
+            <a class="btn btn-gold" href="#shop">Shop the collection <span class="arrow">→</span></a>
+            <a class="btn btn-ghost" href="#serum">Meet Dew Drop</a>
+          </div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#serum" aria-label="Scroll to Dew Drop Serum"><span>Scroll</span><i></i></a>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track" data-marquee>
+        <span>Dewy glass skin</span><em>✦</em><span>Rice ferment</span><em>✦</em><span>5% niacinamide</span><em>✦</em><span>Ceramide barrier care</span><em>✦</em><span>Gentle daily ritual</span><em>✦</em><span>Made to glow</span><em>✦</em>
+        <span>Dewy glass skin</span><em>✦</em><span>Rice ferment</span><em>✦</em><span>5% niacinamide</span><em>✦</em><span>Ceramide barrier care</span><em>✦</em><span>Gentle daily ritual</span><em>✦</em><span>Made to glow</span><em>✦</em>
+      </div>
+    </div>
+
+    <!-- 3D SERUM (scroll-scrubbed HyperFrames render) -->
+    <section class="serum" id="serum" data-serum>
+      <div class="serum-stage">
+        <canvas class="serum-canvas" data-serum-canvas aria-label="3D view of Dew Drop Serum: the dropper lifts out and a golden drop falls"></canvas>
+        <div class="serum-glow"></div>
+        <div class="wrap serum-copy">
+          <article class="beat" data-beat="0">
+            <p class="eyebrow">01 — The hero of the ritual</p>
+            <h2>Dew Drop<br />Serum</h2>
+            <p>A weightless golden serum that melts into skin and leaves it luminous, plump and calm.</p>
+          </article>
+          <article class="beat" data-beat="1">
+            <p class="eyebrow">02 — Inside every drop</p>
+            <h2>Rice ferment<br />+ 5% niacinamide</h2>
+            <p>Rice ferment floods skin with soft, bouncy moisture while niacinamide helps even tone and refine the look of pores.</p>
+          </article>
+          <article class="beat" data-beat="2">
+            <p class="eyebrow">03 — How to use</p>
+            <h2>One drop.<br />Visible glow.</h2>
+            <p>Press two or three drops into damp skin after toner, morning and night. Follow with Cloud Cream.</p>
+          </article>
+          <article class="beat beat-buy" data-beat="3">
+            <p class="eyebrow">04 — Make it yours</p>
+            <h2>Glow, every<br />single morning.</h2>
+            <div class="buy-row">
+              <div class="buy-price"><b data-price="serum"></b><span>30 ml · 1.01 fl. oz.</span></div>
+              <button class="btn btn-gold" data-add="serum">Add to bag <span class="arrow">+</span></button>
+            </div>
+          </article>
+        </div>
+        <ol class="serum-progress" aria-hidden="true">
+          <li data-dot="0"><span>01</span></li>
+          <li data-dot="1"><span>02</span></li>
+          <li data-dot="2"><span>03</span></li>
+          <li data-dot="3"><span>04</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- MEET LAUDAY: the model presents Dew Drop (talking video made with HeyGen) -->
+    <section class="meet section" id="meet" aria-labelledby="meet-title">
+      <div class="wrap meet-grid">
+        <div class="meet-copy">
+          <p class="eyebrow dark">Meet LAUDAY · Kenalan, yuk</p>
+          <h2 class="h-lg" id="meet-title" data-split>Dew Drop,<br />in her words.</h2>
+          <p class="meet-lede" data-reveal>Twenty seconds on why our golden serum sits at the heart of the ritual. Told in Bahasa Indonesia, with captions in Indonesian or English.</p>
+          <ul class="meet-points" data-reveal>
+            <li><b>Rice ferment</b><span>for bouncy, lasting moisture</span></li>
+            <li><b>5% niacinamide</b><span>to help even skin tone</span></li>
+            <li><b>2–3 drops</b><span>after toner, morning and night</span></li>
+          </ul>
+          <div class="meet-buy" data-reveal>
+            <button class="btn btn-navy" data-add="serum">Add Dew Drop · <span data-price="serum"></span></button>
+          </div>
+        </div>
+        <figure class="meet-film" data-meet data-reveal>
+          <div class="meet-frame">
+            <video data-meet-video playsinline muted preload="none" poster="assets/img/web/presenter.webp" aria-label="The LAUDAY model introduces Dew Drop Serum in Bahasa Indonesia">
+              <source data-src-desktop="assets/video/presenter-960.mp4" data-src-mobile="assets/video/presenter-720.mp4" type="video/mp4" />
+              <track kind="captions" srclang="id" label="Bahasa Indonesia" src="assets/video/presenter-id.vtt" default />
+              <track kind="captions" srclang="en" label="English" src="assets/video/presenter-en.vtt" />
+            </video>
+            <p class="meet-caption" data-meet-caption></p>
+            <button class="meet-play" data-meet-play><span class="meet-play-icon" aria-hidden="true"></span><span data-meet-play-label>Play with sound</span></button>
+            <div class="meet-controls">
+              <button class="meet-ctl" data-meet-sound aria-pressed="false">Sound off</button>
+              <div class="meet-langs" role="group" aria-label="Caption language">
+                <button class="meet-ctl is-active" data-meet-lang="id" aria-pressed="true">ID</button>
+                <button class="meet-ctl" data-meet-lang="en" aria-pressed="false">EN</button>
+              </div>
+            </div>
+            <div class="meet-progress" aria-hidden="true"><i data-meet-progress></i></div>
+          </div>
+          <figcaption>Dew Drop Serum · 30 ml</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- SHOP -->
+    <section class="shop section" id="shop">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow dark">The glow collection</p>
+            <h2 class="h-lg" data-split>Six essentials.<br />One golden ritual.</h2>
+          </div>
+          <p class="section-lede" data-reveal>Every LAUDAY formula is built around gentle actives and a soft, dewy finish — layered from cleanse to night, or chosen one at a time.</p>
+        </div>
+        <div class="filters" role="tablist" aria-label="Filter products" data-filters>
+          <button class="chip is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="chip" data-filter="day" role="tab" aria-selected="false">Morning</button>
+          <button class="chip" data-filter="night" role="tab" aria-selected="false">Evening</button>
+        </div>
+        <div class="product-grid" data-products></div>
+      </div>
+    </section>
+
+    <!-- RITUAL (horizontal, pinned) -->
+    <section class="ritual" id="ritual" data-ritual>
+      <div class="ritual-pin">
+        <div class="ritual-head wrap">
+          <p class="eyebrow dark">The ritual</p>
+          <h2 class="h-lg">Your glow,<br />step by step.</h2>
+          <p class="ritual-hint">Scroll <span class="arrow">→</span></p>
+        </div>
+        <div class="ritual-track" data-ritual-track></div>
+      </div>
+    </section>
+
+    <!-- COLLECTION BANNER -->
+    <section class="set" id="set">
+      <div class="set-media" data-parallax>
+        <picture>
+          <source media="(max-width: 767px)" srcset="assets/img/web/collection-model-sm.webp" />
+          <img src="assets/img/web/collection-model.webp" alt="The LAUDAY model at a travertine vanity with all six LAUDAY products" loading="lazy" />
+        </picture>
+      </div>
+      <div class="wrap set-inner">
+        <div class="set-card" data-reveal>
+          <p class="eyebrow dark">The complete glow set</p>
+          <h2>All six essentials, <br />beautifully boxed.</h2>
+          <p>Cleanser, toner, serum, cream, sun veil and sleeping mask — the full morning-to-night ritual in one gift-ready set.</p>
+          <div class="set-price"><b data-price="set"></b><s data-price-was="set"></s><span data-save="set"></span></div>
+          <button class="btn btn-navy" data-add="set">Add the set to bag <span class="arrow">+</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- INGREDIENTS -->
+    <section class="ingredients section" id="ingredients">
+      <div class="wrap ing-grid">
+        <div class="ing-visual">
+          <div class="ing-frame" data-tilt>
+            <img src="assets/img/web/glow-closeup.webp" alt="Close-up of luminous, dewy skin" loading="lazy" />
+            <svg class="ing-ring" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="96" /></svg>
+          </div>
+        </div>
+        <div class="ing-list">
+          <p class="eyebrow dark">What's inside</p>
+          <h2 class="h-lg" data-split>Gentle actives,<br />real glow.</h2>
+          <ol>
+            <li data-reveal><span class="ing-n">01</span><div><h3>Rice ferment filtrate</h3><p>A traditional Korean beauty staple that leaves skin soft, bouncy and naturally radiant.</p></div></li>
+            <li data-reveal><span class="ing-n">02</span><div><h3>Niacinamide</h3><p>Vitamin B3 that helps even the look of skin tone and refine the appearance of pores.</p></div></li>
+            <li data-reveal><span class="ing-n">03</span><div><h3>Ceramides</h3><p>Skin-identical lipids that support a comfortable, healthy-looking moisture barrier.</p></div></li>
+            <li data-reveal><span class="ing-n">04</span><div><h3>Centella asiatica</h3><p>The calming "tiger grass" extract that soothes skin that feels stressed or tight.</p></div></li>
+            <li data-reveal><span class="ing-n">05</span><div><h3>Hyaluronic acid</h3><p>A moisture magnet that draws in hydration for a plump, dewy finish.</p></div></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROMISE -->
+    <section class="promise" id="promise">
+      <div class="wrap">
+        <p class="eyebrow">The LAUDAY promise</p>
+        <h2 class="h-lg light" data-split>Made for skin that<br />deserves softness.</h2>
+        <div class="promise-grid">
+          <div class="promise-item" data-reveal><span>I</span><h3>Gentle by design</h3><p>Thoughtful formulas with a soft touch, made to be layered every single day.</p></div>
+          <div class="promise-item" data-reveal><span>II</span><h3>Ferment-powered</h3><p>Rice ferment and botanical extracts at the heart of every step of the ritual.</p></div>
+          <div class="promise-item" data-reveal><span>III</span><h3>Glow you can see</h3><p>Textures that melt in and leave a dewy, glass-skin finish — never greasy.</p></div>
+        </div>
+      </div>
+      <div class="lineup" data-parallax>
+        <img src="assets/img/web/lineup.webp" alt="The six LAUDAY products on stepped travertine in warm sunlight" loading="lazy" />
+      </div>
+    </section>
+
+    <!-- GLOW GRID -->
+    <section class="glow section" id="glow">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow dark">#LaudayGlow</p>
+            <h2 class="h-lg" data-split>Glow, in every light.</h2>
+          </div>
+          <p class="section-lede" data-reveal>Morning sun, soft window light, evening calm — one ritual for every moment of your day.</p>
+        </div>
+        <div class="glow-grid">
+          <figure class="g1" data-reveal><img src="assets/img/web/ritual-spf.webp" alt="Model in warm sunlight holding Sun Veil SPF 50+" loading="lazy" /></figure>
+          <figure class="g2" data-reveal><img src="assets/img/web/ritual-toner.webp" alt="Model holding Petal Essence toner" loading="lazy" /></figure>
+          <figure class="g3" data-reveal><img src="assets/img/web/ritual-night.webp" alt="Model relaxing at night with Night Bloom Mask" loading="lazy" /></figure>
+          <figure class="g4" data-reveal><img src="assets/img/web/ritual-serum.webp" alt="Model applying a drop of Dew Drop Serum" loading="lazy" /></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLUB -->
+    <section class="club" id="club">
+      <div class="wrap club-inner">
+        <div>
+          <p class="eyebrow">The Glow Club</p>
+          <h2 class="h-lg light">10% off your<br />first ritual.</h2>
+          <p class="club-sub">Join for early access to new drops, skin tips and members-only gifts.</p>
+        </div>
+        <form class="club-form" data-club-form novalidate>
+          <label class="sr-only" for="club-email">Email address</label>
+          <input id="club-email" type="email" name="email" placeholder="Your email address" autocomplete="email" required />
+          <button class="btn btn-gold" type="submit">Join the club <span class="arrow">→</span></button>
+          <p class="form-note" data-club-note role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <a class="logo logo-lg" href="#top">LAUDAY</a>
+        <p class="footer-tag">Skin that wakes up glowing.</p>
+      </div>
+      <div class="footer-cols">
+        <div><h4>Shop</h4><a href="#shop">All products</a><a href="#serum">Dew Drop Serum</a><a href="#set">The Glow Set</a></div>
+        <div><h4>Discover</h4><a href="#ritual">The ritual</a><a href="#ingredients">Ingredients</a><a href="#glow">#LaudayGlow</a></div>
+        <div><h4>Help</h4><a href="mailto:hello@lauday.shop">hello@lauday.shop</a><a href="#club">Glow Club</a><a href="#top">Back to top ↑</a></div>
+      </div>
+      <div class="footer-base">
+        <span>© <span data-year></span> LAUDAY. All rights reserved.</span>
+        <span>lauday.shop</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CART DRAWER -->
+  <div class="cart-scrim" data-cart-close></div>
+  <aside class="cart" data-cart aria-label="Shopping bag" aria-hidden="true">
+    <div class="cart-head">
+      <h3>Your bag</h3>
+      <button class="icon-btn" data-cart-close aria-label="Close bag">✕</button>
+    </div>
+    <div class="cart-items" data-cart-items></div>
+    <div class="cart-foot">
+      <div class="cart-row"><span>Subtotal</span><b data-cart-subtotal>Rp 0</b></div>
+      <p class="cart-note">Shipping and taxes calculated at checkout.</p>
+      <button class="btn btn-gold btn-block" data-checkout>Checkout <span class="arrow">→</span></button>
+    </div>
+  </aside>
+
+  <!-- QUICK VIEW -->
+  <div class="qv" data-qv aria-hidden="true">
+    <div class="qv-scrim" data-qv-close></div>
+    <div class="qv-panel" role="dialog" aria-modal="true" aria-labelledby="qv-title">
+      <button class="icon-btn qv-close" data-qv-close aria-label="Close">✕</button>
+      <div class="qv-media"><img data-qv-img alt="" /></div>
+      <div class="qv-body">
+        <p class="eyebrow dark" data-qv-tag></p>
+        <h3 id="qv-title" data-qv-title></h3>
+        <p class="qv-desc" data-qv-desc></p>
+        <dl class="qv-meta">
+          <div><dt>Key ingredients</dt><dd data-qv-ing></dd></div>
+          <div><dt>How to use</dt><dd data-qv-how></dd></div>
+          <div><dt>Size</dt><dd data-qv-size></dd></div>
+        </dl>
+        <div class="qv-buy"><b data-qv-price></b><button class="btn btn-gold" data-qv-add>Add to bag <span class="arrow">+</span></button></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+  <script src="assets/js/config.js?v=4"></script>
+  <script src="assets/js/main.js?v=5"></script>
+</body>
+</html>
